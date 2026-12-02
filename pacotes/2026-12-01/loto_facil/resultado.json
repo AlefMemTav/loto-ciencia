@@ -1,0 +1,58 @@
+{
+  "status": "conferido",
+  "concurso": 3843,
+  "sorteio": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    13,
+    16,
+    21,
+    24,
+    25
+  ],
+  "acertos": [
+    9,
+    10,
+    10,
+    9,
+    8,
+    9,
+    7,
+    10,
+    9,
+    10
+  ],
+  "melhor": 10,
+  "media_acertos": 9.1,
+  "esperado_aleatorio": 9.0,
+  "premios": [],
+  "controle_pareado": {
+    "n_simulacoes": 100,
+    "p_premio_aleatorio_exato": 0.6735,
+    "media_bilhetes_premiados_exata": 1.0589,
+    "p_premio_controle_condicional": 0.65,
+    "delta_premio_pareado": -0.6735,
+    "media_bilhetes_premiados_controle": 1.04,
+    "dp_media_acertos_teorico": 0.3391,
+    "z_exposicao_hipergeometrica": 0.2949
+  },
+  "auditoria_rateio": {
+    "disponivel": true,
+    "arrecadacao": 20731623.5,
+    "custo_pacote": 35.0,
+    "premio_realizado_total": 0.0,
+    "retorno_liquido": -35.0,
+    "premios_por_faixa": {},
+    "razao_ganhadores_sorteio_obs": 0.5151,
+    "razao_ganhadores_media_pacote": 0.6993,
+    "fator_retencao_esperado": 1.43
+  }
+}
