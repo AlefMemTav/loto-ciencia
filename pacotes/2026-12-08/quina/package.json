@@ -1,0 +1,528 @@
+{
+  "status": "aprovado",
+  "meta": {
+    "jogo": "quina",
+    "data": "2026-12-08",
+    "ultimo_concurso": 7178,
+    "data_ultimo_concurso": "04/12/2026",
+    "seed": 202612081,
+    "tentativas": 1,
+    "commit": "213bff1",
+    "ev_por_real_aleatorio": 0.189,
+    "ev_por_real_ajustado": 0.2286,
+    "ev_por_real_ic90_low": 0.2049,
+    "ev_por_real_ic90_high": 0.2566,
+    "ev_positivo_conformal": false,
+    "concurso_especial_detectado": false,
+    "drift_alerta_popularidade": false,
+    "recomendacao_aposta": "PULAR_CONCURSO"
+  },
+  "jogos": [
+    [
+      20,
+      30,
+      35,
+      45,
+      73
+    ],
+    [
+      17,
+      30,
+      39,
+      52,
+      73
+    ],
+    [
+      17,
+      26,
+      57,
+      61,
+      70
+    ],
+    [
+      15,
+      31,
+      42,
+      60,
+      71
+    ],
+    [
+      27,
+      32,
+      37,
+      41,
+      78
+    ],
+    [
+      21,
+      26,
+      31,
+      46,
+      79
+    ],
+    [
+      1,
+      35,
+      62,
+      67,
+      72
+    ],
+    [
+      21,
+      28,
+      36,
+      61,
+      69
+    ],
+    [
+      19,
+      38,
+      41,
+      51,
+      70
+    ],
+    [
+      1,
+      29,
+      40,
+      49,
+      58
+    ]
+  ],
+  "validacao": [
+    {
+      "jogo": [
+        20,
+        30,
+        35,
+        45,
+        73
+      ],
+      "score": 83,
+      "risco_divisao": "Baixo",
+      "ja_saiu": false,
+      "razao_ganhadores": 0.7998
+    },
+    {
+      "jogo": [
+        17,
+        30,
+        39,
+        52,
+        73
+      ],
+      "score": 92,
+      "risco_divisao": "Baixo",
+      "ja_saiu": false,
+      "razao_ganhadores": 0.7938
+    },
+    {
+      "jogo": [
+        17,
+        26,
+        57,
+        61,
+        70
+      ],
+      "score": 97,
+      "risco_divisao": "Baixo",
+      "ja_saiu": false,
+      "razao_ganhadores": 0.7833
+    },
+    {
+      "jogo": [
+        15,
+        31,
+        42,
+        60,
+        71
+      ],
+      "score": 92,
+      "risco_divisao": "Baixo",
+      "ja_saiu": false,
+      "razao_ganhadores": 0.7499
+    },
+    {
+      "jogo": [
+        27,
+        32,
+        37,
+        41,
+        78
+      ],
+      "score": 100,
+      "risco_divisao": "Baixo",
+      "ja_saiu": false,
+      "razao_ganhadores": 0.7765
+    },
+    {
+      "jogo": [
+        21,
+        26,
+        31,
+        46,
+        79
+      ],
+      "score": 100,
+      "risco_divisao": "Baixo",
+      "ja_saiu": false,
+      "razao_ganhadores": 0.7924
+    },
+    {
+      "jogo": [
+        1,
+        35,
+        62,
+        67,
+        72
+      ],
+      "score": 100,
+      "risco_divisao": "Baixo",
+      "ja_saiu": false,
+      "razao_ganhadores": 0.7121
+    },
+    {
+      "jogo": [
+        21,
+        28,
+        36,
+        61,
+        69
+      ],
+      "score": 97,
+      "risco_divisao": "Baixo",
+      "ja_saiu": false,
+      "razao_ganhadores": 0.7717
+    },
+    {
+      "jogo": [
+        19,
+        38,
+        41,
+        51,
+        70
+      ],
+      "score": 97,
+      "risco_divisao": "Baixo",
+      "ja_saiu": false,
+      "razao_ganhadores": 0.7746
+    },
+    {
+      "jogo": [
+        1,
+        29,
+        40,
+        49,
+        58
+      ],
+      "score": 95,
+      "risco_divisao": "Baixo",
+      "ja_saiu": false,
+      "razao_ganhadores": 0.7901
+    }
+  ],
+  "erros": [],
+  "avisos": [],
+  "relatorio": {
+    "modo": "jogo_real",
+    "perfil_esforco": "forte",
+    "estrategia_base": "cauda_controlada",
+    "seed": 202612081,
+    "quantidade": 10,
+    "candidate_pool_size": 90,
+    "tournament_packages": 180,
+    "monte_carlo_packages": 1000,
+    "null_model_samples": 30000,
+    "score_pacote": 8.558301,
+    "percentil_vs_monte_carlo": 100.0,
+    "p_empirico_mc_supera_ou_iguala": 0.000999,
+    "score_mc_media": -200088.26476,
+    "score_mc_p95": -67.929502,
+    "ranking_torneio": 93,
+    "restricoes": {
+      "numeros_fixos": [],
+      "numeros_evitados": []
+    },
+    "diagnostico_portfolio": {
+      "exposicao_dezenas": {
+        "1": 2,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0,
+        "6": 0,
+        "7": 0,
+        "8": 0,
+        "9": 0,
+        "10": 0,
+        "11": 0,
+        "12": 0,
+        "13": 0,
+        "14": 0,
+        "15": 1,
+        "16": 0,
+        "17": 2,
+        "18": 0,
+        "19": 1,
+        "20": 1,
+        "21": 2,
+        "22": 0,
+        "23": 0,
+        "24": 0,
+        "25": 0,
+        "26": 2,
+        "27": 1,
+        "28": 1,
+        "29": 1,
+        "30": 2,
+        "31": 2,
+        "32": 1,
+        "33": 0,
+        "34": 0,
+        "35": 2,
+        "36": 1,
+        "37": 1,
+        "38": 1,
+        "39": 1,
+        "40": 1,
+        "41": 2,
+        "42": 1,
+        "43": 0,
+        "44": 0,
+        "45": 1,
+        "46": 1,
+        "47": 0,
+        "48": 0,
+        "49": 1,
+        "50": 0,
+        "51": 1,
+        "52": 1,
+        "53": 0,
+        "54": 0,
+        "55": 0,
+        "56": 0,
+        "57": 1,
+        "58": 1,
+        "59": 0,
+        "60": 1,
+        "61": 2,
+        "62": 1,
+        "63": 0,
+        "64": 0,
+        "65": 0,
+        "66": 0,
+        "67": 1,
+        "68": 0,
+        "69": 1,
+        "70": 2,
+        "71": 1,
+        "72": 1,
+        "73": 2,
+        "74": 0,
+        "75": 0,
+        "76": 0,
+        "77": 0,
+        "78": 1,
+        "79": 1,
+        "80": 0
+      },
+      "top_dezenas": [
+        {
+          "dezena": 1,
+          "vezes": 2
+        },
+        {
+          "dezena": 17,
+          "vezes": 2
+        },
+        {
+          "dezena": 21,
+          "vezes": 2
+        },
+        {
+          "dezena": 26,
+          "vezes": 2
+        },
+        {
+          "dezena": 30,
+          "vezes": 2
+        },
+        {
+          "dezena": 31,
+          "vezes": 2
+        },
+        {
+          "dezena": 35,
+          "vezes": 2
+        },
+        {
+          "dezena": 41,
+          "vezes": 2
+        },
+        {
+          "dezena": 61,
+          "vezes": 2
+        },
+        {
+          "dezena": 70,
+          "vezes": 2
+        }
+      ],
+      "max_exposicao": 2,
+      "media_exposicao_usadas": 1.2821,
+      "desvio_exposicao_usadas": 0.45,
+      "overlap_medio": 0.2444,
+      "overlap_max": 2,
+      "pares_repetidos": 1,
+      "pares_repetidos_acima_2": 0,
+      "max_repeticao_par": 2,
+      "trincas_repetidas": 0,
+      "max_repeticao_trinca": 1,
+      "quadras_repetidas": 0,
+      "max_repeticao_quadra": 1,
+      "coocorrencia_media": 10.1386,
+      "arquetipos_unicos": 3,
+      "entropia_arquetipos": 0.9912,
+      "distribuicao_arquetipos": {
+        "0": 4,
+        "1": 3,
+        "2": 3
+      },
+      "dispersao_features": {
+        "soma": {
+          "media": 213.0,
+          "desvio": 15.748,
+          "min": 177.0,
+          "max": 237.0
+        },
+        "span": {
+          "media": 55.4,
+          "desvio": 5.9867,
+          "min": 48.0,
+          "max": 71.0
+        },
+        "pares": {
+          "media": 2.0,
+          "desvio": 0.0,
+          "min": 2.0,
+          "max": 2.0
+        },
+        "gap_medio": {
+          "media": 13.85,
+          "desvio": 1.4967,
+          "min": 12.0,
+          "max": 17.75
+        }
+      },
+      "cobertura_pares_universo": 0.031329,
+      "cobertura_nao_redundante_pares": 0.99,
+      "cobertura_nao_redundante_ternos": 1.0
+    },
+    "diagnostico_calibracao_score": {
+      "score_medio": 65.337704,
+      "score_min": 54.8933,
+      "score_max": 75.666437,
+      "distribuicao_gerada": {
+        "0-39": 0.0,
+        "40-54": 10.0,
+        "55-69": 80.0,
+        "70-84": 10.0,
+        "85-100": 0.0
+      },
+      "distribuicao_historica": {
+        "0-39": 4.360655,
+        "40-54": 38.478556,
+        "55-69": 51.434721,
+        "70-84": 5.725928,
+        "85-100": 0.000139
+      },
+      "distribuicao_modelo_nulo": {
+        "0-39": 4.570026,
+        "40-54": 38.473303,
+        "55-69": 51.99328,
+        "70-84": 4.963358,
+        "85-100": 3.3e-05
+      },
+      "distribuicao_alvo": {
+        "0-39": 4.423466,
+        "40-54": 38.47698,
+        "55-69": 51.602289,
+        "70-84": 5.497157,
+        "85-100": 0.000107
+      },
+      "js_vs_alvo": 0.113579,
+      "js_vs_historico": 0.11302,
+      "js_vs_nulo": 0.115068,
+      "chi_square_vs_alvo": 0.448157,
+      "modelo_version": "score-cal-v3",
+      "n_historico": 7178,
+      "modo_historico": "exato",
+      "n_amostras_modelo_nulo": 30000,
+      "target": "historico_nulo"
+    },
+    "diagnostico_cobertura_historica": {
+      "disponivel": true,
+      "concursos_avaliados": 7178,
+      "media_melhor_acerto_por_concurso": 1.2414,
+      "max_acerto_historico_pacote": 4,
+      "faixas": {
+        "3_acertos": {
+          "bilhetes_observados": 82,
+          "bilhetes_esperados_h0": 82.86,
+          "concursos_atingidos": 82,
+          "concursos_esperados_h0": 82.43
+        },
+        "4_acertos": {
+          "bilhetes_observados": 1,
+          "bilhetes_esperados_h0": 1.12,
+          "concursos_atingidos": 1,
+          "concursos_esperados_h0": 1.12
+        },
+        "5_acertos": {
+          "bilhetes_observados": 0,
+          "bilhetes_esperados_h0": 0.0,
+          "concursos_atingidos": 0,
+          "concursos_esperados_h0": 0.0
+        }
+      }
+    },
+    "diagnostico_antidivisao": {
+      "disponivel": true,
+      "limiar_corte_popularidade": 0.8,
+      "jogos_acima_limiar_corte": 0,
+      "razao_ganhadores_media": 0.7744,
+      "razao_ganhadores_min": 0.7121,
+      "razao_ganhadores_max": 0.7998,
+      "percentil_popularidade_medio": 9.53,
+      "multiplicador_retencao_premio_medio": 1.1012
+    },
+    "diagnostico_ev_ex_ante": {
+      "disponivel": true,
+      "concurso_referencia": 7178,
+      "acumulado_anterior": true,
+      "concurso_especial_detectado": false,
+      "premio_estimado_proximo": 4200000.0,
+      "acumulado_concurso_especial": 1352247.64,
+      "arrecadacao_estimada": 8286242.44,
+      "pool_faixa1_estimado": 4238288.1,
+      "fresh_f1_ratio_estimado": 0.1073,
+      "razao_est_arr_especial": 0.5151,
+      "razao_popularidade_usada": 0.7744,
+      "agio_bolao": 0.0,
+      "ev_por_real_aleatorio": 0.189,
+      "ev_por_real_ajustado": 0.2286,
+      "ev_por_real_ic90_low": 0.2049,
+      "ev_por_real_ic90_high": 0.2566,
+      "ev_positivo_conformal": false,
+      "conformal_q90_log_arr": 0.1612,
+      "ev_fixo_por_real": 0.0,
+      "ev_rateado_por_real": 0.2286,
+      "ganho_relativo_antipopular": 0.2095,
+      "elasticidade_antipopular": 0.7648,
+      "percentil_historico_ev": 33.33,
+      "limiar_top20": 0.4011,
+      "limiar_top10": 0.5657,
+      "recomendacao_aposta": "PULAR_CONCURSO"
+    }
+  }
+}
