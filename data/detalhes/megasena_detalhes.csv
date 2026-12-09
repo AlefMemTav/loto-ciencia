@@ -1,4 +1,6 @@
 Concurso,Data,acumulou,valorArrecadado,valorAcumuladoProximoConcurso,valorEstimadoProximoConcurso,valorAcumuladoConcursoEspecial,concursoEspecial,local,faixa1_ganhadores,faixa1_premio,faixa2_ganhadores,faixa2_premio,faixa3_ganhadores,faixa3_premio,localGanhadores
+3096,08/12/2026,True,24809064.0,3041888.95,7000000.0,178207500.69,False,"ESPAÇO DA SORTE em SÃO PAULO, SP",0.0,0.0,15.0,50698.15,1350.0,804.73,[]
+3095,06/12/2026,False,85405572.0,0.0,3500000.0,177066792.32,False,"ESPAÇO DA SORTE em SÃO PAULO, SP",1.0,128180747.88,68.0,38499.07,4579.0,816.75,"[{""ganhadores"": 1, ""municipio"": ""BREJO SANTO"", ""nomeFatansiaUL"": """", ""serie"": """", ""posicao"": 1, ""uf"": ""CE""}]"
 3094,03/12/2026,True,65006334.0,117708999.9,130000000.0,173139886.81,False,"ESPAÇO DA SORTE em SÃO PAULO, SP",0.0,0.0,98.0,20333.05,5748.0,495.23,[]
 3093,01/12/2026,True,61565502.0,87404896.62,96000000.0,170150928.06,False,"ESPAÇO DA SORTE em SÃO PAULO, SP",0.0,0.0,68.0,27752.46,3659.0,736.8,[]
 3092,29/11/2026,True,60537774.0,79856227.29,88000000.0,167320177.06,False,"ESPAÇO DA SORTE em SÃO PAULO, SP",0.0,0.0,46.0,40340.53,3240.0,818.19,[]
