@@ -1,4 +1,5 @@
 Concurso,Data,acumulou,valorArrecadado,valorAcumuladoProximoConcurso,valorEstimadoProximoConcurso,valorAcumuladoConcursoEspecial,concursoEspecial,local,faixa1_ganhadores,faixa1_premio,faixa2_ganhadores,faixa2_premio,faixa3_ganhadores,faixa3_premio,localGanhadores
+3099,15/12/2026,False,35925480.0,198928671.22,1000000000.0,198928671.22,False,"ESPAÇO DA SORTE em SÃO PAULO, SP",1.0,15317036.35,18.0,58231.21,1883.0,795.2,"[{""ganhadores"": 1, ""municipio"": ""CAMPO GRANDE"", ""nomeFatansiaUL"": """", ""serie"": """", ""posicao"": 1, ""uf"": ""MS""}]"
 3098,13/12/2026,True,38844918.0,11124389.14,16000000.0,181238438.28,False,"ESPAÇO DA SORTE em SÃO PAULO, SP",0.0,0.0,42.0,26984.27,2504.0,646.58,[]
 3097,10/12/2026,True,28946130.0,6591031.84,12000000.0,179538429.28,False,"ESPAÇO DA SORTE em SÃO PAULO, SP",0.0,0.0,38.0,23349.62,2382.0,532.13,[]
 3096,08/12/2026,True,24809064.0,3041888.95,7000000.0,178207500.69,False,"ESPAÇO DA SORTE em SÃO PAULO, SP",0.0,0.0,15.0,50698.15,1350.0,804.73,[]
