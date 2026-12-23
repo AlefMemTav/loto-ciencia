@@ -1,4 +1,5 @@
 Concurso,Data,acumulou,valorArrecadado,valorAcumuladoProximoConcurso,valorEstimadoProximoConcurso,valorAcumuladoConcursoEspecial,concursoEspecial,local,faixa1_ganhadores,faixa1_premio,faixa2_ganhadores,faixa2_premio,faixa3_ganhadores,faixa3_premio,faixa4_ganhadores,faixa4_premio,localGanhadores
+7193,22/12/2026,False,8126586.0,0.0,600000.0,7772099.55,False,"ESPAÇO DA SORTE em SÃO PAULO, SP",1.0,2942568.41,36.0,9879.22,2516.0,134.62,66454.0,5.09,"[{""ganhadores"": 1, ""municipio"": ""ARACAJU"", ""nomeFatansiaUL"": """", ""serie"": """", ""posicao"": 1, ""uf"": ""SE""}]"
 7192,21/12/2026,True,7538172.0,2112713.96,3000000.0,7416447.62,False,"ESPAÇO DA SORTE em SÃO PAULO, SP",0.0,0.0,56.0,5891.09,3932.0,79.9,89023.0,3.52,[]
 7191,19/12/2026,True,7497627.0,1342945.99,2200000.0,7086547.05,False,"ESPAÇO DA SORTE em SÃO PAULO, SP",0.0,0.0,44.0,7457.41,3270.0,95.56,76388.0,4.09,[]
 7190,18/12/2026,True,5653554.0,577318.32,1200000.0,6758420.88,False,"ESPAÇO DA SORTE em SÃO PAULO, SP",0.0,0.0,21.0,11782.01,1621.0,145.36,42404.0,5.55,[]
