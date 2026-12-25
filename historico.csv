@@ -67,3 +67,5 @@ data,jogo,concurso,n_jogos,melhor,media_acertos,esperado_aleatorio,premiados,fai
 2026-12-23,loto_facil,3862,10,10,8.7,9.0,0,
 2026-12-23,loto_mania,3015,10,14,9.3,10.0,0,
 2026-12-23,quina,7194,10,1,0.3,0.3125,0,
+2026-12-24,loto_facil,3863,10,11,8.7,9.0,1,11
+2026-12-24,quina,7195,10,2,0.3,0.3125,0,
