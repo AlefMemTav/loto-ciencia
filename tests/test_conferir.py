@@ -39,6 +39,26 @@ def test_achar_sorteio_por_data(tmp_path):
     assert cf.achar_sorteio("quina_sorteio", date(2026, 11, 12), tmp_path) is None
 
 
+def test_achar_sorteio_sabado_busca_domingo_seguinte(tmp_path):
+    _planilha(tmp_path, "mega_sena_sorteio", [
+        {"Concurso": 3086, "Data": "15/11/2026", "bola 1": 1, "bola 2": 2, "bola 3": 3, "bola 4": 4, "bola 5": 5, "bola 6": 6},
+        {"Concurso": 3099, "Data": "19/12/2026", "bola 1": 10, "bola 2": 11, "bola 3": 12, "bola 4": 13, "bola 5": 14, "bola 6": 15},
+        {"Concurso": 3100, "Data": "20/12/2026", "bola 1": 20, "bola 2": 21, "bola 3": 22, "bola 4": 23, "bola 5": 24, "bola 6": 25},
+    ])
+    # Sábado sem sorteio cai no domingo seguinte (pacote legado)
+    assert cf.achar_sorteio("mega_sena_sorteio", date(2026, 11, 14), tmp_path) == (3086, {1, 2, 3, 4, 5, 6})
+    # Com flag desativada não faz fallback
+    assert cf.achar_sorteio(
+        "mega_sena_sorteio", date(2026, 11, 14), tmp_path, permitir_domingo_seguinte=False
+    ) is None
+    # Sexta-feira (ex.: feriado) nunca puxa sábado/domingo
+    assert cf.achar_sorteio("mega_sena_sorteio", date(2026, 11, 13), tmp_path) is None
+    # Se houve sorteio no próprio sábado, prioriza o sábado
+    assert cf.achar_sorteio("mega_sena_sorteio", date(2026, 12, 19), tmp_path) == (
+        3099, {10, 11, 12, 13, 14, 15}
+    )
+
+
 def test_conferir_pacote_premiado_e_invalido():
     pacote = {"jogos": [[1, 2, 3, 4, 5], [1, 2, 3, 70, 71], [40, 41, 42, 43, 44]], "meta": {"ultimo_concurso": 10}}
     r = cf.conferir_pacote("quina", pacote, 11, {1, 2, 3, 4, 5})
@@ -142,3 +162,28 @@ def test_conferir_pacote_vazio_nao_quebra():
     assert r["status"] == "invalido"
     assert r["motivo"] == "pacote sem jogos"
     assert r["concurso"] == 11
+
+
+def test_main_confere_sabado_legado_sem_duplicar_domingo(tmp_path):
+    dados, reg = tmp_path / "data", tmp_path / "registro"
+    _planilha(dados, "mega_sena_sorteio", [
+        {"Concurso": 3086, "Data": "15/11/2026", "bola 1": 1, "bola 2": 2, "bola 3": 3, "bola 4": 4, "bola 5": 5, "bola 6": 6},
+    ])
+    _planilha(dados, "quina_sorteio", [
+        {"Concurso": 7168, "Data": "15/11/2026", "bola 1": 1, "bola 2": 2, "bola 3": 3, "bola 4": 4, "bola 5": 5},
+    ])
+    sab_mega = _pacote(reg, "2026-11-14", "mega_sena", [[1, 2, 3, 4, 50, 51]], ultimo=3085)
+    sab_quina = _pacote(reg, "2026-11-14", "quina", [[1, 2, 3, 40, 41]], ultimo=7167)
+    dom_quina = _pacote(reg, "2026-11-15", "quina", [[1, 2, 3, 4, 41]], ultimo=7167)
+
+    assert cf.main(["--registro", str(reg), "--dados", str(dados)]) == 0
+    assert (sab_mega / "resultado.json").exists()
+    assert json.loads((sab_mega / "resultado.json").read_text())["concurso"] == 3086
+    # Como existe pacote de domingo para Quina, o de sábado não duplica o concurso 7168
+    assert not (sab_quina / "resultado.json").exists()
+    assert (dom_quina / "resultado.json").exists()
+    linhas = list(csv.DictReader((reg / "historico.csv").open()))
+    assert [(l["data"], l["jogo"], l["concurso"]) for l in linhas] == [
+        ("2026-11-14", "mega_sena", "3086"),
+        ("2026-11-15", "quina", "7168"),
+    ]
