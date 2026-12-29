@@ -4,8 +4,9 @@ Uso:
     python -m app.cli.conferir --registro registro
 
 Para cada `pacotes/<data>/<jogo>/package.json` sem `resultado.json`, procura na
-planilha de `data/` o concurso com a mesma data, conta os acertos de cada jogo,
-grava `resultado.json` e acrescenta uma linha em `historico.csv`.
+planilha de `data/` o concurso com a mesma data (ou domingo seguinte para pacotes
+legados gerados aos sábados), conta os acertos de cada jogo, grava `resultado.json`
+e acrescenta uma linha em `historico.csv`.
 
 Pacote sem sorteio na planilha ainda fica pendente (próxima rodada confere).
 Pacote gerado depois do sorteio (último concurso do pacote >= concurso do dia)
@@ -20,7 +21,7 @@ from hashlib import sha256
 import json
 import math
 import sys
-from datetime import date
+from datetime import date, timedelta
 from pathlib import Path
 
 import numpy as np
@@ -165,11 +166,20 @@ def contar_acertos(jogo: list[int], sorteio: set[int]) -> int:
     return len(set(jogo) & sorteio)
 
 
-def achar_sorteio(slug: str, dia: date, pasta_dados: Path) -> tuple[int, set[int]] | None:
+def achar_sorteio(
+    slug: str,
+    dia: date,
+    pasta_dados: Path,
+    *,
+    permitir_domingo_seguinte: bool = True,
+) -> tuple[int, set[int]] | None:
     df = pd.read_excel(pasta_dados / f"{slug}.xlsx")
     df.columns = [str(c).strip() for c in df.columns]
     datas = pd.to_datetime(df["Data"], dayfirst=True, errors="coerce").dt.date
     achados = df[datas == dia]
+    if achados.empty and permitir_domingo_seguinte and dia.weekday() == 5:
+        # Pacotes legados gerados aos sábados antes da troca do calendário para domingo.
+        achados = df[datas == (dia + timedelta(days=1))]
     if achados.empty:
         return None
     linha = achados.iloc[0]
@@ -388,7 +398,16 @@ def main(argv: list[str] | None = None) -> int:
             pacote = json.loads(arq.read_text(encoding="utf-8"))
             if pacote.get("status") != "aprovado" and not args.incluir_reprovados:
                 continue
-            sorteio = achar_sorteio(SLUGS[jogo], date.fromisoformat(dia_txt), pasta_dados)
+            dia = date.fromisoformat(dia_txt)
+            tem_pacote_dia_seguinte = (
+                raiz / "pacotes" / (dia + timedelta(days=1)).isoformat() / jogo / "package.json"
+            ).exists()
+            sorteio = achar_sorteio(
+                SLUGS[jogo],
+                dia,
+                pasta_dados,
+                permitir_domingo_seguinte=not tem_pacote_dia_seguinte,
+            )
             if sorteio is None:
                 print(f"[{jogo} {dia_txt}] sorteio ainda não está na planilha; fica pendente.")
                 continue

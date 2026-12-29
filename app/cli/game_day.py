@@ -39,12 +39,13 @@ JOGOS: dict[str, str] = {
     "loto_mania": "loto_mania_sorteio",
 }
 
-# Dias de sorteio (segunda=0 ... domingo=6), todos às 20h (calendário Caixa, mai/2026).
-# Feriados podem mudar o calendário: nesses casos use --game <jogo> manualmente.
+# Dias de sorteio (segunda=0 ... domingo=6). Desde 19/07/2026 (Caixa), os sorteios
+# regulares de sábado passaram para domingo às 11h (BRT); seg–sex ocorrem à noite.
+# Feriados e concursos especiais podem mudar o calendário: use --game <jogo> manualmente.
 DIAS_SORTEIO: dict[str, tuple[int, ...]] = {
-    "mega_sena": (1, 3, 5),
-    "quina": (0, 1, 2, 3, 4, 5),
-    "loto_facil": (0, 1, 2, 3, 4, 5),
+    "mega_sena": (1, 3, 6),
+    "quina": (0, 1, 2, 3, 4, 6),
+    "loto_facil": (0, 1, 2, 3, 4, 6),
     "loto_mania": (0, 2, 4),
 }
 

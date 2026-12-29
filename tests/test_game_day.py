@@ -17,7 +17,8 @@ def _checar(jogos, validacoes=None, diag=None, **kw):
 def test_jogos_do_dia_segue_calendario():
     assert gd.jogos_do_dia(date(2026, 11, 10)) == ["mega_sena", "quina", "loto_facil"]  # terça
     assert gd.jogos_do_dia(date(2026, 11, 9)) == ["quina", "loto_facil", "loto_mania"]  # segunda
-    assert gd.jogos_do_dia(date(2026, 11, 8)) == []  # domingo
+    assert gd.jogos_do_dia(date(2026, 11, 8)) == ["mega_sena", "quina", "loto_facil"]  # domingo
+    assert gd.jogos_do_dia(date(2026, 11, 7)) == []  # sábado
 
 
 def test_pacote_valido_sem_erros():
@@ -70,7 +71,7 @@ def test_main_rejeita_argumentos_invalidos(capsys):
 
 
 def test_main_sem_sorteio_nao_faz_nada(tmp_path):
-    assert gd.main(["--data", "2026-11-08", "--out", str(tmp_path)]) == 0
+    assert gd.main(["--data", "2026-11-07", "--out", str(tmp_path)]) == 0
     assert list(tmp_path.iterdir()) == []
 
 
